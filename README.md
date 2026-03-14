@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Mehreen 👋
 
-<!--
-**MehreenAly/MehreenAly** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Web Developer passionate about building modern web applications.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### FTracker – Expense Tracker
+
+A responsive expense tracker that helps users manage income and expenses easily.
+
+🔗 Live Demo  
+https://ftracker-frontendd.vercel.app
+
+💻 Frontend Repository  
+https://github.com/MehreenAly/ftracker-frontendd
+
+⚙ Backend Repository  
+https://github.com/MehreenAly/ftracker-backend
+
+---
+
+## 🛠 Tech Stack
+
+- JavaScript
+- React
+- Node.js
+- MongoDB
+- Tailwind CSS
+- Express.js
+
+---
+
+## 📫 Connect With Me
+
+GitHub: https://github.com/MehreenAly
